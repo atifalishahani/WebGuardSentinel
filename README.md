@@ -17,16 +17,10 @@ A Java Swing desktop application for **passive website security posture assessme
 - A graphical desktop environment.
 
 ## Run on Windows
-1. Extract the ZIP.
-2. Open the `WebGuardSentinel` folder.
-3. Double-click `run.bat`.
-4. If Windows blocks the script, open Command Prompt in this folder and run `run.bat`.
+1. Open the `WebGuardSentinel` folder.
+2. Double-click `run.bat`.
+3. If Windows blocks the script, open Command Prompt in this folder and run `run.bat`.
 
-## Run on Linux / macOS
-```bash
-chmod +x run.sh
-./run.sh
-```
 
 ## How to use
 1. Enter a domain (for example `example.com`) or a full website URL.
@@ -40,11 +34,6 @@ chmod +x run.sh
 WebGuardSentinel/
 ├── src/
 │   └── WebGuardSentinel.java
-├── docs/
-│   ├── WebGuard_Sentinel_SRS_v2.docx
-│   └── WebGuard_Sentinel_Presentation_v2.pptx
-├── run.bat
-├── run.sh
 └── README.md
 ```
 
